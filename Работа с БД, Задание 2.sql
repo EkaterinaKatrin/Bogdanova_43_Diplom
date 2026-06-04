@@ -1,0 +1,10 @@
+SELECT 
+    track, 
+    CASE 
+        WHEN finished THEN 2 
+        WHEN cancelled THEN -1 
+        WHEN inDelivery THEN 1 
+        ELSE 0 
+    END AS status 
+FROM 
+    "Orders";
